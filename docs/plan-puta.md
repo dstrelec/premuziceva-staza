@@ -20,9 +20,11 @@ Za planiranje rezervirati otprilike 55–60 km s pristupima domovima i odvojcima
 
 ## Dnevni raspored
 
+**Za svaku etapu:** koristiti [Plan izlaza i postupanje u nuždi](plan-izlaza-i-nuzde.md) (označeni izlazi, cestovna preuzimanja, kontrolna vremena i 112).
+
 **Dan 1 – najatraktivnija dionica.** Ujutro dolazak u Baške Oštarije, ostavljanje auta na dogovorenom parkiralištu i unaprijed rezerviran kombi do parkirališta Zavižan. Polazak na hodanje po mogućnosti do 10:30–11:00. Pauza kod Rossijeve kolibe. Kroz Hajdučke i Rožanske kukove do Alana; bez dodatnih vrhova ako kasnite ili je teren mokar. Dolazak oko 16–17 h, večera i noćenje.
 
-**Dan 2 – najdulja dionica.** Rani doručak i polazak oko 7 h. Staza vodi prema odvojku za Ograđenicu, izvoru Gornja korita (ne računati na njega bez potvrde), Skorpovcu i Dabarskoj kosi. Spust do doma Ravni dabar. Dolazak planirati do 17–18 h, uz dogovorenu večeru. U slučaju sporijeg napretka ili pogoršanja vremena aktivirati unaprijed dogovoreni plan izlaza; ne nastavljati pod svaku cijenu.
+**Dan 2 – najdulja dionica.** Rani doručak i polazak oko 7 h. Staza vodi prema odvojku za Ograđenicu, izvoru Gornja korita (ne računati na njega bez potvrde), Skorpovcu i Dabarskoj kosi. Spust do doma Ravni dabar. Dolazak planirati do 17–18 h, uz dogovorenu večeru. U slučaju sporijeg napretka ili pogoršanja vremena aktivirati [Plan izlaza i postupanje u nuždi](plan-izlaza-i-nuzde.md): povratak na Alan, zaklon Ograđenica, potvrđeni izlaz Težakovačko vrelo, glavni izlaz Splovine – kota 1176 / Kugina kuća, alternativno Skorpovac ili Dabarska kosa. Ne nastavljati pod svaku cijenu.
 
 **Dan 3 – završetak.** Nakon doručka vratiti se označenim pristupom do Premužićeve staze kako bi se prošao preostali dio; preko Stupačinova prema hostelu/parkiralištu u Baškim Oštarijama. Ručak na cilju (provjeriti rad hostela), zatim povratak prema Varaždinu.
 
