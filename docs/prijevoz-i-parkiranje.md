@@ -18,6 +18,10 @@ Za četiri osobe s ruksacima, najjednostavnije je doći jednim automobilom do **
 
 **Hostel Baške Oštarije**, Baške Oštarije 31: +385 53 674 003, +385 99 266 2641, rc.baskeostarije@gmail.com. Upitati za parkiranje kroz cijeli izlet, dostupnost ručka ili opcionalno noćenje prije transfera. [PP Velebit – hostel](https://pp-velebit.hr/en/plan-your-visit/accommodation).
 
+## Rezervno preuzimanje tijekom izleta
+
+Prije polaska s vozačem dogovoriti točke iz dokumenta [Plan izlaza i postupanje u nuždi](plan-izlaza-i-nuzde.md). Posebno zatražiti potvrdu pristupa makadamskoj cesti na koti 1176 kod Splovina, Kuginoj kući, lokalnoj cesti kod Skorpovca i Dabarskoj kosi, kao i mogućnost preuzimanja na Alanu, Ravnom dabru i završnom dijelu kod Stupačinova/Prpe. Lubenovac i Težakovačko vrelo samo ako se potvrde točan pin, GPX, dozvola i prohodnost. Niti jedna točka na makadamu nije potvrđena kao operativna dok se ne dogovori s vozačem i nadležnima. Skloništa nisu nužno dostupna vozilom.
+
 ## Plan B – dva automobila
 
 Oba auta najprije do Baških Oštarija. Auto A ostaje na cilju. Sva četvorica i oprema u auto B idu do Zavižana. Auto B se ostavlja na dopuštenom parkiralištu kod starta. Po završetku izleta vozači autom A moraju po auto B; ostali mogu čekati u hostelu ili svi ići zajedno. Nakon preuzimanja oba se auta vraćaju kući. Nedostatak: dodatna vožnja po planinskim cestama nakon tri dana hodanja, više goriva i potreba za dva vozača. Obavezno provjeriti mogućnost višednevnog parkiranja u NP i prohodnost cesta oba dana.
@@ -28,7 +32,7 @@ Direktno iz Varaždina do Zavižana, ostaviti auto, zadnji dan preuzimanje u Ba�
 
 ## Predložak upita Dragec prijevozu
 
-> Poštovani, planiramo izlet Premužićevom stazom za 4 planinara krajem svibnja 2027. Trebali bismo privatni transfer u petak 28.5. oko 8:00–8:30 iz Baških Oštarija do dopuštenog parkirališta Zavižan, za 4 osobe i 4 planinarska ruksaka. Molim ponudu za ukupnu cijenu, trajanje vožnje, točno mjesto preuzimanja/iskrcaja i što vrijedi u slučaju snijega, zatvorene ceste ili otkaza. Je li moguće dogovoriti i rezervni prijevoz s Alana ili Ravnog dabra ako bismo morali prekinuti izlet? Hvala, Dario.
+> Poštovani, planiramo izlet Premužićevom stazom za 4 planinara krajem svibnja 2027. Trebali bismo privatni transfer u petak 28.5. oko 8:00–8:30 iz Baških Oštarija do dopuštenog parkirališta Zavižan, za 4 osobe i 4 planinarska ruksaka. Molim ponudu za ukupnu cijenu, trajanje vožnje, točno mjesto preuzimanja/iskrcaja i što vrijedi u slučaju snijega, zatvorene ceste ili otkaza. Je li moguće dogovoriti i rezervni prijevoz za četvero s Alana, Dabarske kose, Ravnog dabra, Kugine kuće te s makadamske ceste kod Splovina (kota 1176: 44.6103, 15.0576) ili Skorpovca? Molim potvrdu prohodnosti i točnih mjesta preuzimanja, dostupnosti vozača, trajanja dolaska i cijene; smatramo ih rezervnima samo nakon potvrde. Hvala, Dario.
 
 ## Troškovi prijevoza i ulaznice
 
