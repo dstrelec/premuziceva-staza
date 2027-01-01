@@ -26,6 +26,8 @@
 
 - [Oprema, hrana, voda i sigurnost](docs/oprema-hrana-voda-sigurnost.md) — kontrolne liste, raspodjela opreme, hrana, pitka voda i sigurnost.
 
+- [Plan izlaza i postupanje u nuždi](docs/plan-izlaza-i-nuzde.md) — izlazi za sva tri dana, GPS točke, kontrolna vremena, rezervni prijevoz i postupanje u nuždi.
+
 ## Prijevoz – preporučena organizacija
 
 Jedan auto iz Varaždina do Baških Oštarija, ostaviti na dopuštenom parkiralištu i privatnim kombijem prije starta do Zavižana. Dragec prijevoz: +385 98 912 6644, dragecprijevoz@gmail.com. Tako na kraju hodanja dolazimo direktno do auta.
